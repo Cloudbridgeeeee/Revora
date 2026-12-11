@@ -1,0 +1,16 @@
+{
+  "name": "Revora",
+  "short_name": "Revora",
+  "description": "AI revenue reconciliation software that connects assessments, receipts and bank settlements so state and local revenue teams can investigate collection gaps with traceable evidence.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a101c",
+  "theme_color": "#0a101c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
