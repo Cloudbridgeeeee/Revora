@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <defs>
-    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#2fd6a3" stop-opacity=".35"/><stop offset="1" stop-color="#0a101c" stop-opacity="0"/></radialGradient>
-    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#5d8bff" stop-opacity=".25"/><stop offset="1" stop-color="#0a101c" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#0a101c"/>
-  <rect width="1200" height="630" fill="url(#r)"/>
-  <rect width="1200" height="630" fill="url(#r2)"/>
-  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fd6a3"/><stop offset="1" stop-color="#5d8bff"/></linearGradient></defs><circle cx="24" cy="24" r="16" fill="none" stroke="url(#g)" stroke-width="8"/><circle cx="40" cy="40" r="16" fill="none" stroke="#f4c45a" stroke-width="8"/></g>
-  <text x="190" y="150" font-family="Space Grotesk, sans-serif" font-size="54" font-weight="600" fill="#eaf1fb">Revora</text>
-  <text x="80" y="330" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="600" fill="#eaf1fb">Find revenue gaps. Make</text>
-  <text x="80" y="414" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="600" fill="#eaf1fb">every collection count.</text>
-  <text x="80" y="560" font-family="monospace" font-size="24" fill="#2fd6a3" letter-spacing="4">AI  ·  GOVTECH  ·  REVENUE INTELLIGENCE</text>
+  <rect width="1200" height="630" fill="#f4f3ef"/>
+  <rect x="770" y="0" width="430" height="630" fill="#1d3557"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="24" cy="24" r="16" fill="none" stroke="#1d3557" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#e9b44c" stroke-width="8" /></g>
+  <text x="152" y="122" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0d1520" letter-spacing="-1">Revora</text>
+  <text x="80" y="300" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">See where assessed</text>
+  <text x="80" y="376" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">revenue becomes</text>
+  <text x="80" y="452" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">missing revenue.</text>
+  <rect x="80" y="498" width="160" height="6" rx="3" fill="#e9b44c"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="24" cy="24" r="16" fill="none" stroke="#e9b44c" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#f4f3ef" stroke-width="8" /></g>
+  <text x="820" y="420" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f4f3ef" fill-opacity=".85">Find revenue gaps.</text>
+  <text x="820" y="454" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f4f3ef" fill-opacity=".85">Make every collection</text>
+  <text x="820" y="488" font-family="Manrope, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f4f3ef" fill-opacity=".85">count.</text>
 </svg>

@@ -1,4 +1,4 @@
-# Revora — proposed AWS architecture
+# Revora: proposed AWS architecture
 
 Revora is designed on AWS so large revenue files are processed quickly, every agency's data stays isolated in its chosen region, and every finding is traceable to its source.
 
@@ -37,7 +37,7 @@ Cleans and standardises bank statements, gateway exports and agent remittance sh
 
 **Role:** Run the reconciliation pipeline
 
-Orchestrates each load: triggers normalisation, calls the matching endpoint, stores findings and notifies the review queue — scaling with file volume.
+Orchestrates each load: triggers normalisation, calls the matching endpoint, stores findings and notifies the review queue: scaling with file volume.
 
 ### Amazon DynamoDB
 
@@ -53,16 +53,16 @@ Turns confirmed findings into plain-language case summaries and answers question
 
 ## Principles
 
-- **Data stays with the agency** — Records remain in the AWS region agreed with each agency, isolated from every other customer.
-- **Evidence is immutable** — Source files are versioned and never edited; every finding links to the original record.
-- **Scales with collections** — Serverless processing handles month-end peaks without idle infrastructure.
+- **Data stays with the agency**. Records remain in the AWS region agreed with each agency, isolated from every other customer.
+- **Evidence is immutable**. Source files are versioned and never edited; every finding links to the original record.
+- **Scales with collections**. Serverless processing handles month-end peaks without idle infrastructure.
 
 ## Safeguards
 
-- **Officers decide** — Revora flags discrepancies. An authorised officer reviews every finding before any action is taken.
-- **Explainable matches** — Every match shows which fields agreed and which did not, so officers can challenge it.
-- **Flags are not conclusions** — A discrepancy may have an innocent explanation. Revora presents evidence, not verdicts.
-- **Least-privilege access** — Role-based permissions, encrypted data and a full audit trail of who viewed and decided what.
+- **Officers decide**. Revora flags discrepancies. An authorised officer reviews every finding before any action is taken.
+- **Explainable matches**. Every match shows which fields agreed and which did not, so officers can challenge it.
+- **Flags are not conclusions**. A discrepancy may have an innocent explanation. Revora presents evidence, not verdicts.
+- **Least-privilege access**. Role-based permissions, encrypted data and a full audit trail of who viewed and decided what.
 
 ## MVP scope
 

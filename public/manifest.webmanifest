@@ -4,8 +4,8 @@
   "description": "AI revenue reconciliation software that connects assessments, receipts and bank settlements so state and local revenue teams can investigate collection gaps with traceable evidence.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a101c",
-  "theme_color": "#0a101c",
+  "background_color": "#f4f3ef",
+  "theme_color": "#f4f3ef",
   "icons": [
     {
       "src": "/favicon.svg",
