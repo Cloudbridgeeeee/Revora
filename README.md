@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Revora.
 - Founder: Folasade Akinrinde (Founder & CEO)
 - Co-founder: Bashir Danjuma (Co-founder & CTO)
 - Co-founder: Chukwudi Nwafor (Co-founder, Product & Integrations)
-- Contact: folasade@revora.site
+- Contact: folasade@getrevora.online
 - Business model: Annual revenue-volume licences
 
 ## Stack

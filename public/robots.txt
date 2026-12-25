@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://revora.site/sitemap.xml
+Sitemap: https://getrevora.online/sitemap.xml
