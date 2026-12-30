@@ -5,6 +5,8 @@ export const business: Business = {
   name: 'Revora',
   domain: 'getrevora.online',
   email: 'folasade@getrevora.online',
+  address: '14 Adeola Odeku Street, Victoria Island, Lagos',
+  phone: { display: '0703 387 2545', tel: '+2347033872545' },
   tagline: 'Find revenue gaps. Make every collection count.',
   industries: ['AI', 'GovTech', 'Revenue Intelligence'],
   description:

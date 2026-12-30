@@ -1,4 +1,4 @@
-import { CheckCircle2, Mail, MapPin, Send } from 'lucide-react'
+import { CheckCircle2, Mail, MapPin, Phone, Send } from 'lucide-react'
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { business } from '../config/business'
@@ -94,7 +94,8 @@ export default function Contact() {
             </div>
             <div className="reveal reveal-right panel space-y-3 p-7 text-sm" style={{ ['--d' as string]: '120ms' }}>
               <a href={`mailto:${business.email}`} className="flex items-center gap-3 text-ink hover:text-accent"><Mail className="h-4 w-4 text-accent" /> {business.email}</a>
-              <p className="flex items-center gap-3 text-ink"><MapPin className="h-4 w-4 text-accent" /> {f!.location}, Nigeria · working with teams worldwide</p>
+              {business.phone && <a href={`tel:${business.phone.tel}`} className="flex items-center gap-3 text-ink hover:text-accent"><Phone className="h-4 w-4 text-accent" /> {business.phone.display}</a>}
+              <p className="flex items-start gap-3 text-ink"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {business.address ? `${business.address}, Nigeria` : `${f!.location}, Nigeria · working with teams worldwide`}</p>
             </div>
           </div>
         </div>

@@ -46,6 +46,13 @@ export function Footer() {
                 {business.email}
               </a>
             </div>
+            {(business.address || business.phone) && (
+              <p className="mt-6 max-w-md text-sm text-on-accent/60">
+                {business.address && <span>{business.address}, Nigeria</span>}
+                {business.address && business.phone && <span aria-hidden="true"> · </span>}
+                {business.phone && <a href={`tel:${business.phone.tel}`} className="whitespace-nowrap transition hover:text-on-accent">{business.phone.display}</a>}
+              </p>
+            )}
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
             {cols.map((col) => (

@@ -4,7 +4,7 @@ import { Section } from '../components/ui/Section'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 
 const PRIVACY = [
-  ['Who we are', `${business.name} (“we”) provides ${business.description.charAt(0).toLowerCase() + business.description.slice(1)} Contact: ${business.email}.`],
+  ['Who we are', `${business.name} (“we”) provides ${business.description.charAt(0).toLowerCase() + business.description.slice(1)} Contact: ${business.email}${business.phone ? `, ${business.phone.display}` : ''}.${business.address ? ` Registered office: ${business.address}, Nigeria.` : ''}`],
   ['What we collect', 'Contact details you send through our forms, and the data you or your organisation upload into the product during a pilot or subscription.'],
   ['How we use it', 'To reply to you, to provide the service your organisation has asked for, and to keep it secure. We do not sell personal data and we do not use customer data to train shared models.'],
   ['Where it is stored', 'Customer data is stored on Amazon Web Services in the region agreed with your organisation, encrypted in transit and at rest.'],
@@ -28,7 +28,7 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
   const rows = isP ? PRIVACY : TERMS
   return (
     <>
-      <PageHeader eyebrow="Legal" title={isP ? 'Privacy notice' : 'Terms of use'} intro={`Draft, last updated ${new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}.`} />
+      <PageHeader eyebrow="Legal" title={isP ? 'Privacy notice' : 'Terms of use'} intro="Last updated December 2026." />
       <Section tight>
         <div className="mx-auto max-w-3xl space-y-8">
           {rows.map(([h, p], i) => (

@@ -245,6 +245,10 @@ export interface Business {
   name: string
   domain: string
   email: string
+  /** Registered office, shown on Contact, footer and legal pages when set. */
+  address?: string
+  /** Phone as displayed, plus the international form for tel: links. */
+  phone?: { display: string; tel: string }
   tagline: string
   industries: string[]
   description: string
